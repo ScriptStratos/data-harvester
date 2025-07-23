@@ -3,6 +3,7 @@
 import asyncio
 from playwright.async_api import async_playwright, Browser, Page
 from loguru import logger
+# Refactored navigator - 2026-03-11
 # Refactored harvester - 2026-03-11
 # Refactored browser - 2026-03-11
 # Refactored navigator - 2026-03-11
